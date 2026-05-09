@@ -250,7 +250,7 @@ async def chat(request: ChatRequest):
                 ai_error=ai_error
             )
 
-            if ai_success:
+            if ai_success:#this is idk
                 final      = ai_answer.strip()
                 source     = "excel+ai"
                 confidence = conf
