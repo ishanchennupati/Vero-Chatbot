@@ -1,0 +1,25 @@
+.env
+chatbot.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+.venv-1/
+
+# Environment variables
+.env
+
+# Database
+*.db
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
